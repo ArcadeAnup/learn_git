@@ -1,0 +1,1 @@
+print("Its a not a game")
